@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://majelistaklimsafarisubuhkeccipayung.github.io/sitemap.xml
